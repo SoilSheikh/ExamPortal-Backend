@@ -1,0 +1,6 @@
+@ExamPortalBackend_HostAddress = http://localhost:5012
+
+GET {{ExamPortalBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
